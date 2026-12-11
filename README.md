@@ -1,4 +1,4 @@
-I am Zhiyuan Liang, who is a PhD student at University of Michigan supervised by Prof. <a href="http://yanranwang.com/">Joyce Yan-Ran Wang</a> and Prof. <a href="https://websites.umich.edu/~wluee/">Wei Lu</a>.
+I am Zhiyuan Liang.
 
 Previously, I received my bachelor degree from University of Science and Technology of China. During my undergraduate studies, I was fortunate to do research at <a href="https://data-science.ustc.edu.cn">USTC Lab of Data Science</a>, <a href="https://www.huaxiuyao.io/aiming-lab">UNC AIMING Lab</a>, and <a href="https://ai.comp.nus.edu.sg/"> NUS HPC AI Lab</a>.
 
